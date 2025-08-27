@@ -1,0 +1,38 @@
+# Python
+**/__pycache__/
+**/*.pyc
+**/.pytest_cache/
+**/.mypy_cache/
+**/.coverage
+
+# Env files (do not commit secrets)
+*.env
+*.env.*
+odr_backend/.env
+
+# Virtual environments
+odr_backend/venv/
+
+# Logs and OS
+**/*.log
+**/.DS_Store
+**/Thumbs.db
+
+# IDE
+**/.idea/
+**/.vs/
+**/.vscode/
+
+# Flutter
+odr_frontend/build/
+odr_frontend/.dart_tool/
+odr_frontend/.flutter-plugins
+odr_frontend/.flutter-plugins-dependencies
+odr_frontend/android/.gradle/
+odr_frontend/android/local.properties
+odr_frontend/ios/Pods/
+
+# Project-specific large/local artifacts
+odr_backend/deps/
+odr_backend/uploaded_files/
+

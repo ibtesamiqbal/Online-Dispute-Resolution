@@ -1,0 +1,30 @@
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+pydantic==2.8.2
+pydantic-settings==2.4.0
+python-multipart==0.0.9
+
+# Security
+passlib[bcrypt]==1.7.4
+pyjwt==2.9.0
+
+# Mongo
+pymongo[srv]==4.8.0
+
+# Parsing / OCR
+pdfminer.six==20231228
+python-docx==1.1.2
+pillow==10.4.0
+pytesseract==0.3.13
+docx2txt==0.8
+
+# AI (Legal-BERT + optional text generation)
+transformers==4.43.4
+torch==2.3.1
+sentencepiece==0.2.0
+accelerate==0.33.0
+requests==2.32.3
+openai>=1.0.0
+
+# Export
+reportlab==4.2.2
