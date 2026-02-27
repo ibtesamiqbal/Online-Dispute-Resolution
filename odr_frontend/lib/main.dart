@@ -10,7 +10,7 @@ import 'dart:html' as html;
 class AppConfig {
   static const String baseUrl = String.fromEnvironment(
     'BASE_URL',
-    defaultValue: 'http://192.168.10.3:8000',
+    defaultValue: 'http://192.168.10.8:8000',
   );
   static const String apiPrefix = '/api';
 }
